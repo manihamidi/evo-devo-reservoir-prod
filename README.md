@@ -27,10 +27,16 @@ python analysis/plot_combined_figure3.py
 
 ## Training
 
-To train a model from scratch:
+To train a single model with default parameters:
 
 ```bash
-python training/train_growth.py --param_file training/param_files/<sweep_file>
+python training/train_growth.py
+```
+
+To run a full parameter sweep (one job per line in the sweep file):
+
+```bash
+python training/parallel_dispatcher.py --params_file <sweep_name>
 ```
 
 Sweep files for both N-parity and N-DMS tasks are provided in `training/param_files/`.
